@@ -4,23 +4,39 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem 2.5rem;
+  gap: 1rem;
   padding: 0.6rem $padding-base;
   border-bottom: 1px solid var(--color-border);
   flex-wrap: wrap;
+}
 
-  .section {
-    display: flex;
-    align-items: center;
-    color: var(--brand-cream);
-    font-weight: 600;
-    text-decoration: none;
-    transition: color 0.15s ease;
+// Imię i nazwisko: pojawia się powoli, tak jak heksagony na stronie głównej.
+.name {
+  color: var(--brand-cream);
+  font-size: clamp(1.25rem, 3vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+  animation: nameAppear 1.4s ease-out backwards;
 
-    &:hover,
-    &:focus-visible {
-      color: var(--brand-gold);
-    }
+  &:hover,
+  &:focus-visible {
+    color: var(--brand-gold);
+  }
+}
+
+@keyframes nameAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name {
+    animation: none;
   }
 }
 

@@ -16,9 +16,7 @@ function Footer() {
       </div>
 
       <nav className={classes.column}>
-        <Link to="/aboutme">About me</Link>
         <Link to="/portfolio">Portfolio</Link>
-        <Link to="/interests">Interests</Link>
       </nav>
 
       <div className={classes.column}>

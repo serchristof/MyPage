@@ -3,26 +3,18 @@ import { HexGrid, Layout, Hexagon, Pattern } from "react-hexgrid";
 import tory from "../img/tory.jpg";
 import classes from "../styles/BodyHexGrid.module.scss";
 import { Link } from "react-router-dom";
+
+// Romb: Planiteus u góry, Portfolio i Trovebites po bokach, Intracore na dole.
+// About me i Interests są na razie ukryte (podstrony /aboutme i /interests zostają).
 const HEXES = [
   {
     id: "planiteus",
     q: 0,
-    r: -2,
-    s: 2,
+    r: -1,
+    s: 1,
     label: "Planiteus",
-    kind: "text",
     url: "https://www.planiteus.pl",
     featured: true,
-  },
-  {
-    id: "about",
-    q: 0,
-    r: 0,
-    s: 0,
-    label: "About me",
-    kind: "image",
-    color: "#4f46e5",
-    path: "/aboutme",
   },
   {
     id: "portfolio",
@@ -30,46 +22,88 @@ const HEXES = [
     r: 1,
     s: 1,
     label: "Portfolio",
-    kind: "text",
-    color: "#caef44",
     path: "/portfolio",
   },
   {
-    id: "interests",
+    id: "trovebites",
     q: 2,
     r: -1,
     s: -1,
-    label: "Interests",
-    kind: "text",
-    color: "#10b981",
-    path: "/interests",
+    label: "Trovebites",
+    url: "https://trovebites.com/",
   },
   {
     id: "intracore",
-    q: 1,
+    q: 0,
     r: 1,
-    s: -2,
-    label: "Intracore",
-    kind: "text",
-    color: "#f59e0b",
-    path: "/intracore",
-  },
-  {
-    id: "trovebites",
-    q: -1,
-    r: 2,
     s: -1,
-    label: "Trovbites",
-    kind: "text",
-    color: "#ef4444",
-    path: "/trovebites",
+    label: "Intracore",
+    note: "w budowie",
+    disabled: true,
   },
 ];
+
+function hexagonClassName(hex) {
+  return [
+    classes.hexagon,
+    hex.featured && classes.hexagonFeatured,
+    hex.disabled && classes.hexagonDisabled,
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
+function HexLabel({ hex }) {
+  const labelClassName =
+    hex.label.length > 10 ? classes.labelLong : classes.label;
+
+  if (!hex.note) {
+    return (
+      <text x="0" y="0" className={labelClassName}>
+        {hex.label}
+      </text>
+    );
+  }
+
+  return (
+    <>
+      <text x="0" y="-0.6" className={labelClassName}>
+        {hex.label}
+      </text>
+      <text x="0" y="1.2" className={classes.noteLabel}>
+        {hex.note}
+      </text>
+    </>
+  );
+}
+
+function HexTarget({ hex, children }) {
+  if (hex.disabled) {
+    return children;
+  }
+  if (hex.url) {
+    return (
+      <a
+        href={hex.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={classes.hexLink}
+      >
+        {children}
+      </a>
+    );
+  }
+  return (
+    <Link to={hex.path} className={classes.hexLink}>
+      {children}
+    </Link>
+  );
+}
 
 function BodyHexGrid() {
   return (
     <div className={classes.hexGridContainer}>
-      <HexGrid width={724} height={708} viewBox="-18.1 -19.6 36.2 35.4">
+      <HexGrid width={724} height={488} viewBox="-18.1 -12.2 36.2 24.4">
         <Pattern id="hex-image" link={tory} />
 
         <Layout
@@ -78,52 +112,30 @@ function BodyHexGrid() {
           spacing={1.03}
           origin={{ x: 0, y: 0 }}
         >
-          {HEXES.map((hex, index) => {
-            const isLongLabel = hex.label.length > 10;
-            const labelClassName = isLongLabel
-              ? classes.labelLong
-              : classes.label;
-            const hexClassName = hex.featured
-              ? `${classes.hexagon} ${classes.hexagonFeatured}`
-              : classes.hexagon;
-
-            const hexagon = (
-              <Hexagon q={hex.q} r={hex.r} s={hex.s} className={hexClassName}>
-                <text
-                  x="0"
-                  y="0"
-                  className={labelClassName}
-                  textAnchor="middle"
-                  dominantBaseline="middle"
+          {HEXES.map((hex, index) => (
+            <g
+              key={hex.id}
+              className={
+                hex.disabled
+                  ? `${classes.hexGroup} ${classes.hexGroupDisabled}`
+                  : classes.hexGroup
+              }
+              style={{ animationDelay: `${index * 0.2}s` }}
+              aria-disabled={hex.disabled || undefined}
+            >
+              {hex.disabled && <title>{`${hex.label} – ${hex.note}`}</title>}
+              <HexTarget hex={hex}>
+                <Hexagon
+                  q={hex.q}
+                  r={hex.r}
+                  s={hex.s}
+                  className={hexagonClassName(hex)}
                 >
-                  {hex.label}
-                </text>
-              </Hexagon>
-            );
-
-            return (
-              <g
-                key={hex.id}
-                className={classes.hexGroup}
-                style={{ animationDelay: `${index * 0.2}s` }}
-              >
-                {hex.url ? (
-                  <a
-                    href={hex.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={classes.hexLink}
-                  >
-                    {hexagon}
-                  </a>
-                ) : (
-                  <Link to={hex.path} className={classes.hexLink}>
-                    {hexagon}
-                  </Link>
-                )}
-              </g>
-            );
-          })}
+                  <HexLabel hex={hex} />
+                </Hexagon>
+              </HexTarget>
+            </g>
+          ))}
         </Layout>
       </HexGrid>
     </div>

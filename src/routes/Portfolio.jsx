@@ -159,6 +159,21 @@ function Portfolio() {
           </section>
 
           <section className={classes.section}>
+            <h2 className={classes.sectionTitle}>{t.languages}</h2>
+            {cv.jezyki.map((j, i) => (
+              <div key={i}>
+                <div className={classes.rating}>
+                  <span>
+                    {j.jezyk} <em>({j.poziom})</em>
+                  </span>
+                  <Dots value={j.poziomLiczba} />
+                </div>
+                {j.uwaga && <p className={classes.note}>{j.uwaga}</p>}
+              </div>
+            ))}
+          </section>
+
+          <section className={classes.section}>
             <h2 className={classes.sectionTitle}>{t.software}</h2>
             {cv.programy.map((p, i) => (
               <div key={i} className={classes.rating}>
@@ -199,18 +214,6 @@ function Portfolio() {
               ))}
             </ul>
             <p className={classes.note}>{cv.inneUmiejetnosci}</p>
-          </section>
-
-          <section className={classes.section}>
-            <h2 className={classes.sectionTitle}>{t.languages}</h2>
-            {cv.jezyki.map((j, i) => (
-              <div key={i} className={classes.rating}>
-                <span>
-                  {j.jezyk} <em>({j.poziom})</em>
-                </span>
-                <Dots value={j.poziomLiczba} />
-              </div>
-            ))}
           </section>
 
           <section className={classes.section}>

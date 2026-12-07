@@ -130,6 +130,39 @@ $backgroundPhoto: "../img/background_moder.jpg";
   fill: var(--brand-navy);
 }
 
+// Kafelek "w budowie": wyszarzony, bez linku i bez efektu najechania.
+.hexGroup.hexGroupDisabled {
+  opacity: 0.55;
+
+  &:hover,
+  &:focus-within {
+    transform: none;
+  }
+}
+
+.hexagonDisabled {
+  cursor: default;
+  stroke: var(--color-muted);
+  stroke-dasharray: 0.6 0.4;
+
+  polygon {
+    fill-opacity: 0.6;
+  }
+}
+
+.noteLabel {
+  @extend .label;
+  fill: var(--brand-gold);
+  font-size: 0.036rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.hexagonDisabled .label,
+.hexagonDisabled .labelLong {
+  fill: var(--brand-cream);
+}
+
 @keyframes hexAppear {
   from {
     opacity: 0;

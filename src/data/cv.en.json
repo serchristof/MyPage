@@ -1,7 +1,7 @@
 {
   "lokalizacja": "Tricity area, Poland",
   "naglowek": "Chief Planning Manager · Infrastructure Project Planning & Controls",
-  "opis": "Chief Planning Manager with knowledge of the Polish Construction Law and FIDIC contract conditions. Strong communication and managerial skills. Experienced in multi-discipline coordination of works on large infrastructure projects. Pioneer in implementing new software and IT solutions.",
+  "opis": "Chief Planning Manager with knowledge of the Polish Construction Law and FIDIC contract conditions. Strong communication and managerial skills. Experienced in multi-discipline coordination of works on large infrastructure projects. Pioneer in implementing new software and IT solutions. English B2+, spoken and written – approx. 2 years working abroad.",
   "doswiadczenie": [
     {
       "id": 1,
@@ -98,8 +98,9 @@
     },
     {
       "jezyk": "English",
-      "poziom": "upper intermediate",
-      "poziomLiczba": 3
+      "poziom": "B2+ – spoken and written",
+      "poziomLiczba": 4,
+      "uwaga": "Approx. 2 years working abroad in an international team (Rail Baltica, Latvia)."
     }
   ],
   "hobby": [
@@ -179,5 +180,5 @@
       "organizator": "CONTRACT"
     }
   ],
-  "zgoda": "I hereby consent to the processing of my personal data for the purposes necessary for the recruitment process, in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (GDPR)."
+  "zgoda": "I hereby consent to the processing of my personal data for the purposes of the recruitment process, in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (GDPR)."
 }

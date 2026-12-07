@@ -19,7 +19,7 @@
     }
   ],
   "naglowek": "Główny Kierownik ds. Planowania · Planowanie i kontrola projektów infrastrukturalnych",
-  "opis": "Główny Kierownik ds. Planowania ze znajomością przepisów Prawa budowlanego i warunków kontraktowych FIDIC. Wysokie umiejętności komunikacyjne i menedżerskie. Doświadczenie w wielobranżowej koordynacji robót na dużych projektach infrastrukturalnych. Pionier we wdrażaniu nowego oprogramowania i rozwiązań IT.",
+  "opis": "Główny Kierownik ds. Planowania ze znajomością przepisów Prawa budowlanego i warunków kontraktowych FIDIC. Wysokie umiejętności komunikacyjne i menedżerskie. Doświadczenie w wielobranżowej koordynacji robót na dużych projektach infrastrukturalnych. Pionier we wdrażaniu nowego oprogramowania i rozwiązań IT. Angielski B2+ w mowie i piśmie – ok. 2 lata pracy za granicą.",
   "atuty": [
     "Umiejętności zarządcze i przywódcze",
     "Komunikatywność",
@@ -234,8 +234,9 @@
     },
     {
       "jezyk": "Angielski",
-      "poziom": "upper intermediate",
-      "poziomLiczba": 3
+      "poziom": "B2+ – w mowie i piśmie",
+      "poziomLiczba": 4,
+      "uwaga": "Ok. 2 lata pracy za granicą w międzynarodowym zespole (Rail Baltica, Łotwa)."
     }
   ],
   "hobby": [
