@@ -136,20 +136,6 @@ function Portfolio() {
           </section>
 
           <section className={classes.section}>
-            <h2 className={classes.sectionTitle}>{t.experience}</h2>
-            {cv.doswiadczenie.map((exp) => (
-              <div key={exp.id} className={classes.entry}>
-                <p className={classes.entryDate}>{exp.okres}</p>
-                <p className={classes.entryTitle}>{exp.firma}</p>
-                <p className={classes.entrySub}>{exp.stanowisko}</p>
-                {exp.wartosc && (
-                  <p className={classes.entryValue}>{exp.wartosc}</p>
-                )}
-              </div>
-            ))}
-          </section>
-
-          <section className={classes.section}>
             <h2 className={classes.sectionTitle}>{t.strengths}</h2>
             <ul className={classes.checkList}>
               {cv.atuty.map((a, i) => (
@@ -182,6 +168,27 @@ function Portfolio() {
               </div>
             ))}
           </section>
+
+          <section className={classes.section}>
+            <h2 className={classes.sectionTitle}>{t.education}</h2>
+            {cv.edukacja.map((e, i) => (
+              <div key={i} className={classes.entry}>
+                <p className={classes.entryDate}>{e.okres}</p>
+                <p className={classes.entryTitle}>{e.uczelnia}</p>
+                <p className={classes.entrySub}>{e.wydzial}</p>
+                <p className={classes.entrySub}>{e.kierunek}</p>
+              </div>
+            ))}
+          </section>
+
+          <section className={classes.section}>
+            <h2 className={classes.sectionTitle}>{t.interests}</h2>
+            <ul className={classes.checkList}>
+              {cv.hobby.map((h, i) => (
+                <li key={i}>{h}</li>
+              ))}
+            </ul>
+          </section>
         </aside>
 
         <main className={classes.main}>
@@ -195,13 +202,15 @@ function Portfolio() {
           </header>
 
           <section className={classes.section}>
-            <h2 className={classes.sectionTitle}>{t.education}</h2>
-            {cv.edukacja.map((e, i) => (
-              <div key={i} className={classes.entry}>
-                <p className={classes.entryDate}>{e.okres}</p>
-                <p className={classes.entryTitle}>{e.uczelnia}</p>
-                <p className={classes.entrySub}>{e.wydzial}</p>
-                <p className={classes.entrySub}>{e.kierunek}</p>
+            <h2 className={classes.sectionTitle}>{t.experience}</h2>
+            {cv.doswiadczenie.map((exp) => (
+              <div key={exp.id} className={classes.entry}>
+                <p className={classes.entryDate}>{exp.okres}</p>
+                <p className={classes.entryTitle}>{exp.firma}</p>
+                <p className={classes.entrySub}>{exp.stanowisko}</p>
+                {exp.wartosc && (
+                  <p className={classes.entryValue}>{exp.wartosc}</p>
+                )}
               </div>
             ))}
           </section>
@@ -220,20 +229,12 @@ function Portfolio() {
             <h2 className={classes.sectionTitle}>{t.trainings}</h2>
             {cv.szkolenia.map((s, i) => (
               <div key={i} className={classes.entry}>
-                <p className={classes.entryDate}>{s.okres}</p>
+                <p className={classes.entryDate}>
+                  {s.okres} · {s.organizator}
+                </p>
                 <p className={classes.entryTitle}>{s.nazwa}</p>
-                <p className={classes.entrySub}>{s.organizator}</p>
               </div>
             ))}
-          </section>
-
-          <section className={classes.section}>
-            <h2 className={classes.sectionTitle}>{t.interests}</h2>
-            <ul className={classes.checkList}>
-              {cv.hobby.map((h, i) => (
-                <li key={i}>{h}</li>
-              ))}
-            </ul>
           </section>
         </main>
       </div>
