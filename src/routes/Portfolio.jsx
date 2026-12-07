@@ -118,8 +118,20 @@ function Portfolio() {
           <section className={classes.section}>
             <h2 className={classes.sectionTitle}>{t.personal}</h2>
             <ul className={classes.plainList}>
-              <li>{cv.telefon}</li>
-              <li>{cv.email}</li>
+              <li>
+                <a href={`tel:${cv.telefon.replace(/\s/g, "")}`}>{cv.telefon}</a>
+              </li>
+              <li>
+                <a href={`mailto:${cv.email}`}>{cv.email}</a>
+              </li>
+              <li>{cv.lokalizacja}</li>
+              {cv.linki.map((link) => (
+                <li key={link.url}>
+                  <a href={link.url} target="_blank" rel="noopener noreferrer">
+                    {link.etykieta}
+                  </a>
+                </li>
+              ))}
             </ul>
           </section>
 
@@ -130,6 +142,9 @@ function Portfolio() {
                 <p className={classes.entryDate}>{exp.okres}</p>
                 <p className={classes.entryTitle}>{exp.firma}</p>
                 <p className={classes.entrySub}>{exp.stanowisko}</p>
+                {exp.wartosc && (
+                  <p className={classes.entryValue}>{exp.wartosc}</p>
+                )}
               </div>
             ))}
           </section>
@@ -159,6 +174,7 @@ function Portfolio() {
             <h1 className={classes.name}>
               {cv.imie} {cv.nazwisko}
             </h1>
+            <p className={classes.headline}>{cv.naglowek}</p>
             <h3 className={classes.heroSubtitle}>{t.objective}</h3>
             <p className={classes.heroText}>{cv.opis}</p>
           </header>
@@ -218,6 +234,8 @@ function Portfolio() {
           </section>
         </main>
       </div>
+
+      <p className={classes.consent}>{cv.zgoda}</p>
     </div>
   );
 }

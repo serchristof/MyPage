@@ -3,7 +3,23 @@
   "nazwisko": "Chorąży",
   "telefon": "+48 721 894 870",
   "email": "krzysztof.chorazy@gmail.com",
-  "opis": "Main Planning Manager with knowledge of the provisions of the Construction Law and FIDIC rules. High communication and managerial skills. Experience in multi-discipline coordination of works on large infrastructural projects. Pioneer in implementing new software and IT solutions.",
+  "lokalizacja": "Rejon Trójmiasta",
+  "linki": [
+    {
+      "etykieta": "krzysztof-chorazy.pl",
+      "url": "https://www.krzysztof-chorazy.pl"
+    },
+    {
+      "etykieta": "github.com/serchristof",
+      "url": "https://github.com/serchristof"
+    },
+    {
+      "etykieta": "planiteus.pl",
+      "url": "https://www.planiteus.pl"
+    }
+  ],
+  "naglowek": "Główny Kierownik ds. Planowania · Planowanie i kontrola projektów infrastrukturalnych",
+  "opis": "Główny Kierownik ds. Planowania ze znajomością przepisów Prawa budowlanego i warunków kontraktowych FIDIC. Wysokie umiejętności komunikacyjne i menedżerskie. Doświadczenie w wielobranżowej koordynacji robót na dużych projektach infrastrukturalnych. Pionier we wdrażaniu nowego oprogramowania i rozwiązań IT.",
   "atuty": [
     "Umiejętności zarządcze i przywódcze",
     "Komunikatywność",
@@ -14,62 +30,57 @@
     {
       "id": 1,
       "firma": "BUDIMEX S.A.",
-      "okres": "01.04.2026 – present",
-      "stanowisko": "Chief Planning Manager in the nuclear energy department – Leader"
+      "okres": "01.04.2026 – obecnie",
+      "stanowisko": "Główny Kierownik ds. Planowania w dziale energetyki jądrowej – Lider. Kontrakt: Earthworks (nr zamówienia 751462)",
+      "wartosc": "Wartość kontraktu: ponad 200 mln zł"
     },
     {
       "id": 2,
       "firma": "ERB Rail JV",
       "okres": "01.06.2024 – 31.03.2026",
-      "stanowisko": "South General planning and logistic manager. Planning and risk manager and south planning field supervisor. Construction of Rail Baltica Latvia"
+      "stanowisko": "Generalny Kierownik ds. Planowania i Logistyki (odcinek południowy). Kierownik ds. planowania i ryzyka oraz nadzór terenowy planowania na odcinku południowym. Budowa Rail Baltica na Łotwie",
+      "wartosc": "Wartość kontraktu: szacunkowo ponad 5 mld zł"
     },
     {
       "id": 3,
       "firma": "BUDIMEX S.A.",
       "okres": "01.02.2020 – 31.05.2024",
-      "stanowisko": "Chief Planning Manager on the project: Construction of the Gdynia Port railway station"
+      "stanowisko": "Główny Kierownik ds. Planowania na projekcie: Budowa stacji kolejowej Gdynia Port",
+      "wartosc": "Wartość kontraktu: ponad 1,5 mld zł"
     },
     {
       "id": 4,
       "firma": "BUDIMEX S.A.",
       "okres": "01.02.2018 – 31.01.2020",
-      "stanowisko": "Chief Planning Manager on the project: Construction of a railway line no. 7 in the scope of: Lot A Otwock - Pilawa, Lot B Pilawa - Dęblin"
+      "stanowisko": "Główny Kierownik ds. Planowania na projekcie: Budowa linii kolejowej nr 7 w zakresie: LOT A Otwock – Pilawa, LOT B Pilawa – Dęblin",
+      "wartosc": "Wartość kontraktu: ponad 1 mld zł"
     },
     {
       "id": 5,
       "firma": "BUDIMEX S.A.",
       "okres": "01.02.2017 – 31.01.2018",
-      "stanowisko": "Financial, Materials and Planning Manager on the project: Construction of a railroad bypass line no. 20 in Warsaw"
+      "stanowisko": "Kierownik ds. Finansów, Materiałów i Planowania na projekcie: Budowa kolejowej linii obwodowej nr 20 w Warszawie",
+      "wartosc": "Wartość kontraktu: ponad 60 mln zł"
     },
     {
       "id": 6,
       "firma": "BUDIMEX S.A.",
       "okres": "11.07.2015 – 31.01.2017",
-      "stanowisko": "Planning Specialist on the project: ITPOK in the scope of reconstruction of Gdyńska street and Bałtycka street in Poznań"
+      "stanowisko": "Specjalista ds. Planowania na projekcie: ITPOK – przebudowa ul. Gdyńskiej i ul. Bałtyckiej w Poznaniu",
+      "wartosc": "Wartość kontraktu: ponad 70 mln zł"
     },
     {
       "id": 7,
       "firma": "BUDIMEX S.A.",
       "okres": "12.11.2013 – 10.07.2015",
-      "stanowisko": "Construction engineer on the project: Construction of a railway line no. 9 in the scope of: Montowo – Susz (LCS Iława)"
+      "stanowisko": "Inżynier budowy na projekcie: Budowa linii kolejowej nr 9 w zakresie: Montowo – Susz (LCS Iława)",
+      "wartosc": "Wartość kontraktu: ponad 700 mln zł"
     },
     {
       "id": 8,
-      "firma": "PKP PLK S.A. CRI w Poznaniu",
-      "okres": "01.07.2013 - 30.09.2013",
-      "stanowisko": "Contract Manager assistant"
-    },
-    {
-      "id": 9,
-      "firma": "SENER Sp. z o.o.",
-      "okres": "02.07.2012 - 28.09.2012",
-      "stanowisko": "Main Designer assistant"
-    },
-    {
-      "id": 10,
-      "firma": "FEROCO S.A.",
-      "okres": "01.07.2011 – 31.07.2011",
-      "stanowisko": "Trainee engineer on the construction site: Railway line no. 9 in the scope of: LCS Gdynia"
+      "firma": "Praktyki i staże",
+      "okres": "07.2011 – 09.2013",
+      "stanowisko": "PKP PLK S.A. CRI w Poznaniu – asystent kierownika kontraktu; SENER Sp. z o.o. – asystent głównego projektanta; FEROCO S.A. – praktykant na budowie linii kolejowej nr 9 (LCS Gdynia)"
     }
   ],
   "uprawnienia": [
@@ -77,31 +88,123 @@
     "Uprawnienia budowlane bez ograniczeń do kierowania robotami w specjalności inżynieryjnej drogowej"
   ],
   "programy": [
-    { "nazwa": "Primavera P6", "poziom": 5 },
-    { "nazwa": "Tilos", "poziom": 5 },
-    { "nazwa": "Powerproject 4D", "poziom": 5 },
-    { "nazwa": "Novade", "poziom": 5 },
-    { "nazwa": "MS Project", "poziom": 4 },
-    { "nazwa": "MS Excel", "poziom": 4 },
-    { "nazwa": "MS Word / PowerPoint / Visio / Access", "poziom": 4 },
-    { "nazwa": "Power BI", "poziom": 3 },
-    { "nazwa": "Synchro", "poziom": 3 },
-    { "nazwa": "AutoCad / AutoCad Civil 3D", "poziom": 3 },
-    { "nazwa": "Autodesk Navisworks / BIMVision", "poziom": 3 }
+    {
+      "nazwa": "Primavera P6",
+      "poziom": 5
+    },
+    {
+      "nazwa": "Tilos",
+      "poziom": 5
+    },
+    {
+      "nazwa": "Powerproject 4D",
+      "poziom": 5
+    },
+    {
+      "nazwa": "Novade",
+      "poziom": 5
+    },
+    {
+      "nazwa": "MS Project",
+      "poziom": 4
+    },
+    {
+      "nazwa": "MS Excel",
+      "poziom": 4
+    },
+    {
+      "nazwa": "MS Word / PowerPoint / Visio / Access",
+      "poziom": 4
+    },
+    {
+      "nazwa": "Power BI",
+      "poziom": 3
+    },
+    {
+      "nazwa": "Synchro",
+      "poziom": 3
+    },
+    {
+      "nazwa": "AutoCad / AutoCad Civil 3D",
+      "poziom": 3
+    },
+    {
+      "nazwa": "Autodesk Navisworks / BIMVision",
+      "poziom": 3
+    }
   ],
   "inneUmiejetnosci": "Bardzo dobra znajomość procedur FIDIC (yellow, red book) oraz PMBOK Guide. Prawo jazdy kat. B.",
   "szkolenia": [
-    { "okres": "22.03.2022 – 24.03.2022", "nazwa": "CERTIFICATE T103 TILOS Advanced Training Program", "organizator": "DAT Computer Concepts" },
-    { "okres": "28.02.2019", "nazwa": "Oracle Primavera P6 advanced training in project management", "organizator": "DAT Computer Concepts" },
-    { "okres": "29.10.2018 – 30.10.2018", "nazwa": "Formal and legal aspects of modernization and construction of railway lines", "organizator": "IKKU Training and Consulting Centre" },
-    { "okres": "27.08.2018 – 28.08.2018", "nazwa": "Project management", "organizator": "CERTES" },
-    { "okres": "08.12.2016 – 09.12.2016", "nazwa": "Earthworks", "organizator": "Academy of Engineers Budimex S.A." },
-    { "okres": "06.09.2016 – 07.09.2016", "nazwa": "Managing people and safety on the construction site", "organizator": "House of Skills" },
-    { "okres": "20.06.2016 – 21.06.2016", "nazwa": "NORMA PRO - program support in the basic scope and advanced", "organizator": "Academy of Engineers Budimex S.A." },
-    { "okres": "06.06.2016 – 07.06.2016", "nazwa": "Economic and formal procedures of production", "organizator": "Academy of Engineers Budimex S.A." },
-    { "okres": "30.11 – 01.12.2015", "nazwa": "Microsoft Project 2013 – advanced course", "organizator": "Comarch" },
-    { "okres": "23.11.2015 – 24.11.2015", "nazwa": "MS Excel 2010 intermediate (dedicated)", "organizator": "PC OPEN" },
-    { "okres": "10.02.2014 – 11.02.2014", "nazwa": "Implementation of the investment in accordance with the FIDIC contract conditions", "organizator": "CONTRACT" }
+    {
+      "okres": "17.11.2026 – 18.11.2026",
+      "nazwa": "Lean Construction – efektywne zarządzanie projektem kolejowym z Last Planner System®",
+      "organizator": "BE PARTNERS"
+    },
+    {
+      "okres": "25.05.2026",
+      "nazwa": "Od harmonogramu do roszczeń (6 h)",
+      "organizator": "SIDiR – Polska Krajowa Organizacja FIDIC"
+    },
+    {
+      "okres": "28.04.2026",
+      "nazwa": "ISO 19443:2018 – systemy zarządzania jakością w łańcuchu dostaw sektora energetyki jądrowej (certyfikat nr 0120-P04/PL/NUS/2026)",
+      "organizator": "Moonlogic Sp. z o.o."
+    },
+    {
+      "okres": "22.03.2022 – 24.03.2022",
+      "nazwa": "Certyfikat T103 TILOS – zaawansowany program szkoleniowy",
+      "organizator": "DAT Computer Concepts"
+    },
+    {
+      "okres": "28.02.2019",
+      "nazwa": "Oracle Primavera P6 – szkolenie zaawansowane z zarządzania projektami",
+      "organizator": "DAT Computer Concepts"
+    },
+    {
+      "okres": "29.10.2018 – 30.10.2018",
+      "nazwa": "Formalno-prawne aspekty modernizacji i budowy linii kolejowych",
+      "organizator": "IKKU Training and Consulting Centre"
+    },
+    {
+      "okres": "27.08.2018 – 28.08.2018",
+      "nazwa": "Zarządzanie projektami",
+      "organizator": "CERTES"
+    },
+    {
+      "okres": "08.12.2016 – 09.12.2016",
+      "nazwa": "Roboty ziemne",
+      "organizator": "Akademia Inżynierów Budimex S.A."
+    },
+    {
+      "okres": "06.09.2016 – 07.09.2016",
+      "nazwa": "Zarządzanie ludźmi i bezpieczeństwem na budowie",
+      "organizator": "House of Skills"
+    },
+    {
+      "okres": "20.06.2016 – 21.06.2016",
+      "nazwa": "NORMA PRO – obsługa programu w zakresie podstawowym i zaawansowanym",
+      "organizator": "Akademia Inżynierów Budimex S.A."
+    },
+    {
+      "okres": "06.06.2016 – 07.06.2016",
+      "nazwa": "Ekonomiczne i formalne procedury produkcji",
+      "organizator": "Akademia Inżynierów Budimex S.A."
+    },
+    {
+      "okres": "30.11.2015 – 01.12.2015",
+      "nazwa": "Microsoft Project 2013 – kurs zaawansowany",
+      "organizator": "Comarch"
+    },
+    {
+      "okres": "23.11.2015 – 24.11.2015",
+      "nazwa": "MS Excel 2010 – poziom średniozaawansowany (szkolenie dedykowane)",
+      "organizator": "PC OPEN"
+    },
+    {
+      "okres": "10.02.2014 – 11.02.2014",
+      "nazwa": "Realizacja inwestycji zgodnie z warunkami kontraktowymi FIDIC",
+      "organizator": "CONTRACT"
+    }
   ],
   "edukacja": [
     {
@@ -124,8 +227,21 @@
     }
   ],
   "jezyki": [
-    { "jezyk": "Polski", "poziom": "ojczysty", "poziomLiczba": 5 },
-    { "jezyk": "Angielski", "poziom": "upper intermediate", "poziomLiczba": 3 }
+    {
+      "jezyk": "Polski",
+      "poziom": "ojczysty",
+      "poziomLiczba": 5
+    },
+    {
+      "jezyk": "Angielski",
+      "poziom": "upper intermediate",
+      "poziomLiczba": 3
+    }
   ],
-  "hobby": ["Spływy kajakowe", "Oglądanie lekkoatletyki", "Nowe technologie IT"]
+  "hobby": [
+    "Spływy kajakowe",
+    "Oglądanie lekkoatletyki",
+    "Nowe technologie IT"
+  ],
+  "zgoda": "Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)."
 }

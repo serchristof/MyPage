@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Skany certyfikatów i materiały szkoleniowe (nie publikować w publicznym repo)
+src/data/trainings/

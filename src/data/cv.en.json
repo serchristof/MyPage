@@ -1,4 +1,64 @@
 {
+  "lokalizacja": "Tricity area, Poland",
+  "naglowek": "Chief Planning Manager · Infrastructure Project Planning & Controls",
+  "opis": "Chief Planning Manager with knowledge of the Polish Construction Law and FIDIC contract conditions. Strong communication and managerial skills. Experienced in multi-discipline coordination of works on large infrastructure projects. Pioneer in implementing new software and IT solutions.",
+  "doswiadczenie": [
+    {
+      "id": 1,
+      "firma": "BUDIMEX S.A.",
+      "okres": "01.04.2026 – present",
+      "stanowisko": "Chief Planning Manager in the nuclear energy department – Leader. Contract: Earthworks (order no. 751462)",
+      "wartosc": "Contract value: over PLN 200 m"
+    },
+    {
+      "id": 2,
+      "firma": "ERB Rail JV",
+      "okres": "01.06.2024 – 31.03.2026",
+      "stanowisko": "General Planning and Logistics Manager (south section). Planning and risk manager and south section planning field supervisor. Construction of Rail Baltica in Latvia",
+      "wartosc": "Contract value: estimated over PLN 5 bn"
+    },
+    {
+      "id": 3,
+      "firma": "BUDIMEX S.A.",
+      "okres": "01.02.2020 – 31.05.2024",
+      "stanowisko": "Chief Planning Manager on the project: Construction of the Gdynia Port railway station",
+      "wartosc": "Contract value: over PLN 1.5 bn"
+    },
+    {
+      "id": 4,
+      "firma": "BUDIMEX S.A.",
+      "okres": "01.02.2018 – 31.01.2020",
+      "stanowisko": "Chief Planning Manager on the project: Construction of railway line no. 7 in the scope of: Lot A Otwock – Pilawa, Lot B Pilawa – Dęblin",
+      "wartosc": "Contract value: over PLN 1 bn"
+    },
+    {
+      "id": 5,
+      "firma": "BUDIMEX S.A.",
+      "okres": "01.02.2017 – 31.01.2018",
+      "stanowisko": "Financial, Materials and Planning Manager on the project: Construction of railway bypass line no. 20 in Warsaw",
+      "wartosc": "Contract value: over PLN 60 m"
+    },
+    {
+      "id": 6,
+      "firma": "BUDIMEX S.A.",
+      "okres": "11.07.2015 – 31.01.2017",
+      "stanowisko": "Planning Specialist on the project: ITPOK – reconstruction of Gdyńska Street and Bałtycka Street in Poznań",
+      "wartosc": "Contract value: over PLN 70 m"
+    },
+    {
+      "id": 7,
+      "firma": "BUDIMEX S.A.",
+      "okres": "12.11.2013 – 10.07.2015",
+      "stanowisko": "Construction Engineer on the project: Construction of railway line no. 9 in the scope of: Montowo – Susz (LCS Iława)",
+      "wartosc": "Contract value: over PLN 700 m"
+    },
+    {
+      "id": 8,
+      "firma": "Internships",
+      "okres": "07.2011 – 09.2013",
+      "stanowisko": "PKP PLK S.A. CRI Poznań – Contract Manager assistant; SENER Sp. z o.o. – Main Designer assistant; FEROCO S.A. – trainee engineer on railway line no. 9 (LCS Gdynia)"
+    }
+  ],
   "atuty": [
     "Management and leadership skills",
     "Strong communication skills",
@@ -31,8 +91,93 @@
     }
   ],
   "jezyki": [
-    { "jezyk": "Polish", "poziom": "native", "poziomLiczba": 5 },
-    { "jezyk": "English", "poziom": "upper intermediate", "poziomLiczba": 3 }
+    {
+      "jezyk": "Polish",
+      "poziom": "native",
+      "poziomLiczba": 5
+    },
+    {
+      "jezyk": "English",
+      "poziom": "upper intermediate",
+      "poziomLiczba": 3
+    }
   ],
-  "hobby": ["Kayaking trips", "Watching athletics", "New IT technologies"]
+  "hobby": [
+    "Kayaking trips",
+    "Watching athletics",
+    "New IT technologies"
+  ],
+  "szkolenia": [
+    {
+      "okres": "17.11.2026 – 18.11.2026",
+      "nazwa": "Lean Construction – effective railway project management with the Last Planner System®",
+      "organizator": "BE PARTNERS"
+    },
+    {
+      "okres": "25.05.2026",
+      "nazwa": "From schedule to claims (6 h)",
+      "organizator": "SIDiR – Polish National Member of FIDIC"
+    },
+    {
+      "okres": "28.04.2026",
+      "nazwa": "ISO 19443:2018 – quality management systems for the nuclear energy supply chain (certificate no. 0120-P04/PL/NUS/2026)",
+      "organizator": "Moonlogic Sp. z o.o."
+    },
+    {
+      "okres": "22.03.2022 – 24.03.2022",
+      "nazwa": "CERTIFICATE T103 TILOS Advanced Training Program",
+      "organizator": "DAT Computer Concepts"
+    },
+    {
+      "okres": "28.02.2019",
+      "nazwa": "Oracle Primavera P6 advanced training in project management",
+      "organizator": "DAT Computer Concepts"
+    },
+    {
+      "okres": "29.10.2018 – 30.10.2018",
+      "nazwa": "Formal and legal aspects of modernization and construction of railway lines",
+      "organizator": "IKKU Training and Consulting Centre"
+    },
+    {
+      "okres": "27.08.2018 – 28.08.2018",
+      "nazwa": "Project management",
+      "organizator": "CERTES"
+    },
+    {
+      "okres": "08.12.2016 – 09.12.2016",
+      "nazwa": "Earthworks",
+      "organizator": "Academy of Engineers Budimex S.A."
+    },
+    {
+      "okres": "06.09.2016 – 07.09.2016",
+      "nazwa": "Managing people and safety on the construction site",
+      "organizator": "House of Skills"
+    },
+    {
+      "okres": "20.06.2016 – 21.06.2016",
+      "nazwa": "NORMA PRO – program support in the basic and advanced scope",
+      "organizator": "Academy of Engineers Budimex S.A."
+    },
+    {
+      "okres": "06.06.2016 – 07.06.2016",
+      "nazwa": "Economic and formal procedures of production",
+      "organizator": "Academy of Engineers Budimex S.A."
+    },
+    {
+      "okres": "30.11.2015 – 01.12.2015",
+      "nazwa": "Microsoft Project 2013 – advanced course",
+      "organizator": "Comarch"
+    },
+    {
+      "okres": "23.11.2015 – 24.11.2015",
+      "nazwa": "MS Excel 2010 intermediate (dedicated)",
+      "organizator": "PC OPEN"
+    },
+    {
+      "okres": "10.02.2014 – 11.02.2014",
+      "nazwa": "Implementation of the investment in accordance with the FIDIC contract conditions",
+      "organizator": "CONTRACT"
+    }
+  ],
+  "zgoda": "I hereby consent to the processing of my personal data for the purposes necessary for the recruitment process, in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (GDPR)."
 }
