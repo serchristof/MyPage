@@ -1,0 +1,38 @@
+{
+  "atuty": [
+    "Management and leadership skills",
+    "Strong communication skills",
+    "Creativity / implementing new IT solutions",
+    "Multi-discipline coordination"
+  ],
+  "uprawnienia": [
+    "Unrestricted building licence to manage construction works in the railway engineering specialty, covering railway structures",
+    "Unrestricted building licence to manage construction works in the road engineering specialty"
+  ],
+  "inneUmiejetnosci": "Very good knowledge of FIDIC procedures (Yellow and Red Book) and the PMBOK Guide. Driving licence category B.",
+  "edukacja": [
+    {
+      "okres": "2012-2013",
+      "uczelnia": "Poznan University of Technology",
+      "wydzial": "Faculty of Civil and Environmental Engineering",
+      "kierunek": "Master's degree, field of study: Railway Engineering"
+    },
+    {
+      "okres": "2009-2013",
+      "uczelnia": "Poznan University of Technology",
+      "wydzial": "Faculty of Engineering Management",
+      "kierunek": "Engineer's degree, field of study: Management"
+    },
+    {
+      "okres": "2007-2012",
+      "uczelnia": "Poznan University of Technology",
+      "wydzial": "Faculty of Civil and Environmental Engineering",
+      "kierunek": "Engineer's degree, field of study: Railway Engineering"
+    }
+  ],
+  "jezyki": [
+    { "jezyk": "Polish", "poziom": "native", "poziomLiczba": 5 },
+    { "jezyk": "English", "poziom": "upper intermediate", "poziomLiczba": 3 }
+  ],
+  "hobby": ["Kayaking trips", "Watching athletics", "New IT technologies"]
+}

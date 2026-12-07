@@ -6,7 +6,7 @@ import logo from "../img/logo-header.png";
 
 function Header() {
   return (
-    <div>
+    <div className="no-print">
       <header className={`hero ${classes.header}`}>
         <Link to="/">
           <img src={logo} className={classes.logo} alt="Logo" />

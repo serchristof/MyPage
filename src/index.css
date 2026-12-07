@@ -42,3 +42,34 @@ p {
   margin: 1.5rem 1rem;
   padding: 1.5rem;
 }
+
+/* --- Wydruk / PDF --- */
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  html {
+    font-size: 12px;
+  }
+
+  html,
+  body {
+    background: #fff;
+  }
+
+  #root,
+  #root > div {
+    min-height: 0;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

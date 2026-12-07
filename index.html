@@ -17,6 +17,11 @@
       };
       applyTheme();
       darkScheme.addEventListener("change", applyTheme);
+      // Wydruk / PDF zawsze w jasnym motywie.
+      addEventListener("beforeprint", () => {
+        document.documentElement.dataset.theme = "light";
+      });
+      addEventListener("afterprint", applyTheme);
     </script>
   </head>
   <body>
